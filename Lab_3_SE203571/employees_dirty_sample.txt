@@ -1,0 +1,10 @@
+E014, Olivia White, HR, 1000, 20, 100, active
+E004, Duplicate ID Test, Developer, 1000, 10, 50, active
+EX01, Invalid ID Format, Developer, 1000, 10, 50, active
+E015, Missing Fields, Developer, 1000
+E016, Bad Role Value, Coach, 1000, 10, 50, active
+E017, Negative Salary, Developer, -500, 10, 50, active
+E018, Working Days Out Of Range, Developer, 1000, 30, 50, active
+E019, Negative Bonus, Developer, 1000, 10, -50, active
+E020, Bad Status Value, Developer, 1000, 10, 50, onleave
+E021, , Developer, 1000, 10, 50, active
