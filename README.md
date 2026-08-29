@@ -153,8 +153,7 @@ For additional learning materials and reference documentation:
 
 ## Contact & Support
 
-- **Instructor**: [Contact information from course syllabus]
-- **Teaching Assistant**: [Contact information from course syllabus]
+- **Instructor**: Nguyen Tan Phuc
 - **University Contact**: FPT University HCMC
 
 ## License
@@ -166,5 +165,3 @@ All materials in this repository are for educational purposes. Refer to FPT Univ
 **Created**: August 2026  
 **Last Modified**: August 29, 2026  
 **Repository Owner**: tranvotiendo
-
-**Happy Coding! 🚀**
